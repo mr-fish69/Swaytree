@@ -1,7 +1,0 @@
-{
-  "required": true,
-  "package": "swaytree.mixin",
-  "compatibilityLevel": "JAVA_17",
-  "client": ["RenderChunkRegionMixin", "SodiumWorldSliceMixin"],
-  "injectors": { "defaultRequire": 1 }
-}
