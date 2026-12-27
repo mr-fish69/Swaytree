@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "swaytree",
+  "version": "${version}",
+  "name": "SwayTree",
+  "description": "Makes trees marked with a buried SwayTree sign sway in the wind. Client only.",
+  "environment": "client",
+  "entrypoints": {
+    "main": ["swaytree.SwayTree"],
+    "client": ["swaytree.client.SwayTreeClient"]
+  },
+  "mixins": [ { "config": "swaytree.mixins.json", "environment": "client" } ],
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
